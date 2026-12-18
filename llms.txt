@@ -1,0 +1,65 @@
+# Anandhi Illam - Open-Source Web Apps
+
+> Free and open source web apps for everyone in India: 46 calculators and a GST billing app. Built by the owner for personal use and shared free with everyone. No sign-up, no data stored. To support the project: https://buymeacoffee.com/mindsurf11n11
+
+## Main sections
+- [Dashboard](https://anandhiillam.netlify.app/): overview of tools, billing app and Anandhi Illam.
+- [Tools hub](https://anandhiillam.netlify.app/tools.html): all calculators.
+- [Free Billing App](https://anandhiillam.netlify.app/billing.html): GST invoice, quotation and receipt generator. A4 PDF, Excel, WhatsApp share, UPI QR, 11 Indian languages. Temporary record: nothing is stored.
+- [Anandhi Illam](https://anandhiillam.netlify.app/anandhi.html): the family home and its location on Google Maps.
+- [Open source](https://anandhiillam.netlify.app/open-source.html): licence (Apache-2.0), source code, how to contribute.
+- [Code of Conduct](https://anandhiillam.netlify.app/code-of-conduct.html): community rules (Contributor Covenant 2.1).
+
+## Calculators
+- [Home Loan EMI Calculator](https://anandhiillam.netlify.app/calculators/home-loan-emi/): Calculate home loan EMI, total interest and the year-wise repayment schedule.
+- [Personal Loan EMI Calculator](https://anandhiillam.netlify.app/calculators/personal-loan-emi/): Find the EMI, total interest and processing cost of a personal loan.
+- [Car Loan EMI Calculator](https://anandhiillam.netlify.app/calculators/car-loan-emi/): Work out your car loan EMI and total cost before you visit the showroom.
+- [Two-Wheeler & Vehicle Loan EMI Calculator](https://anandhiillam.netlify.app/calculators/two-wheeler-loan-emi/): EMI calculator for bikes, scooters and other vehicle loans.
+- [Gold Loan Calculator](https://anandhiillam.netlify.app/calculators/gold-loan/): Estimate how much loan you can get on your gold, and the monthly interest or EMI.
+- [Business Loan EMI Calculator](https://anandhiillam.netlify.app/calculators/business-loan-emi/): EMI, interest and total cost for a small-business or working-capital loan.
+- [Loan Against Property (LAP) Calculator](https://anandhiillam.netlify.app/calculators/loan-against-property/): EMI calculator for loans taken against your house, shop or land.
+- [Credit Card EMI Calculator](https://anandhiillam.netlify.app/calculators/credit-card-emi/): See the real cost of converting a credit card purchase into EMI.
+- [Credit Card Payoff Calculator](https://anandhiillam.netlify.app/calculators/credit-card-payoff/): Find out how long it takes to clear your credit card balance and how much interest you will pay.
+- [Loan Prepayment Calculator](https://anandhiillam.netlify.app/calculators/loan-prepayment/): See how much interest and time you save by making a part-prepayment on your loan.
+- [Loan Eligibility Calculator](https://anandhiillam.netlify.app/calculators/loan-eligibility/): Estimate the maximum loan a bank may approve based on your income and existing EMIs.
+- [Flat to Reducing Rate Calculator](https://anandhiillam.netlify.app/calculators/flat-to-reducing-rate/): Convert a flat interest rate into the true reducing-balance rate before taking a vehicle or personal loan.
+- [Education Loan EMI Calculator](https://anandhiillam.netlify.app/calculators/education-loan/): Plan an education loan with a study-period moratorium and see EMI after the course.
+- [SIP Calculator](https://anandhiillam.netlify.app/calculators/sip-calculator/): Estimate the future value of your monthly SIP with an optional yearly step-up.
+- [Lumpsum Investment Calculator](https://anandhiillam.netlify.app/calculators/lumpsum-calculator/): See how a one-time investment can grow over the years.
+- [Fixed Deposit (FD) Calculator](https://anandhiillam.netlify.app/calculators/fd-calculator/): Calculate FD maturity amount and interest with monthly, quarterly or yearly compounding.
+- [Recurring Deposit (RD) Calculator](https://anandhiillam.netlify.app/calculators/rd-calculator/): Find the maturity value of a monthly recurring deposit.
+- [PPF Calculator](https://anandhiillam.netlify.app/calculators/ppf-calculator/): Estimate your Public Provident Fund maturity for yearly deposits.
+- [Goal Planner (SIP for a Target)](https://anandhiillam.netlify.app/calculators/goal-planner/): Find the monthly SIP needed to reach a savings goal like a house, car or wedding.
+- [Savings Goal Timeline Calculator](https://anandhiillam.netlify.app/calculators/savings-goal-timeline/): How long will it take to reach your savings goal at your current monthly saving?
+- [Retirement Planner](https://anandhiillam.netlify.app/calculators/retirement-planner/): Estimate the retirement corpus you need and the monthly SIP to build it.
+- [Inflation Calculator](https://anandhiillam.netlify.app/calculators/inflation-calculator/): See what today’s money will cost — or be worth — in the future.
+- [Rule of 72 Calculator](https://anandhiillam.netlify.app/calculators/rule-of-72/): Quickly estimate how many years it takes to double your money.
+- [50/30/20 Budget Rule Calculator](https://anandhiillam.netlify.app/calculators/budget-50-30-20/): Split your income into needs, wants and savings using the popular 50/30/20 rule.
+- [Emergency Fund Calculator](https://anandhiillam.netlify.app/calculators/emergency-fund/): How much emergency fund do you need, and how long will it take to build?
+- [Simple & Compound Interest Calculator](https://anandhiillam.netlify.app/calculators/simple-compound-interest/): Compare simple interest and compound interest on any amount.
+- [Car Affordability Calculator (20/4/10 Rule)](https://anandhiillam.netlify.app/calculators/car-affordability/): Find the car price you can comfortably afford using the 20/4/10 rule.
+- [Home Affordability Calculator](https://anandhiillam.netlify.app/calculators/home-affordability/): How expensive a house can you afford based on your income, EMIs and down payment?
+- [Should I Buy It? Purchase Decision Helper](https://anandhiillam.netlify.app/calculators/should-i-buy-it/): Check whether a purchase is worth it: work-days of income, cost per use and a clear verdict.
+- [EMI vs Cash Calculator](https://anandhiillam.netlify.app/calculators/emi-vs-cash/): Should you pay cash with a discount or take an EMI? Compare the true cost.
+- [Better Deal (Unit Price) Calculator](https://anandhiillam.netlify.app/calculators/better-deal/): Compare two packs or brands and find which one is cheaper per unit.
+- [EV vs Petrol Running Cost Calculator](https://anandhiillam.netlify.app/calculators/ev-vs-petrol/): Compare monthly running cost of an electric car and a petrol car, with break-even time.
+- [GST Calculator (Add / Remove GST)](https://anandhiillam.netlify.app/calculators/gst-calculator/): Add GST to a price or remove it from a GST-inclusive price, with CGST, SGST and IGST split.
+- [Discount Calculator](https://anandhiillam.netlify.app/calculators/discount-calculator/): Find the final price after one or two successive discounts.
+- [Profit Margin & Markup Calculator](https://anandhiillam.netlify.app/calculators/profit-margin-calculator/): Calculate profit, margin and markup — or the selling price for a target margin.
+- [Selling Price Calculator (with GST)](https://anandhiillam.netlify.app/calculators/selling-price-calculator/): Set a selling price from your cost, desired margin and GST rate.
+- [Percentage Finder & Calculator](https://anandhiillam.netlify.app/calculators/percentage-calculator/): Find any percentage: Value 1 as a % of Value 2, a % of a value, increase or decrease by a %, percentage change and the whole from a part.
+- [Probability Calculator](https://anandhiillam.netlify.app/calculators/probability-calculator/): Find the chance that two independent events both happen, either happens or neither happens, plus odds and repeated tries.
+- [BMI Calculator (India & WHO)](https://anandhiillam.netlify.app/calculators/bmi-calculator/): Check your body mass index and healthy weight range using Asian (India) or WHO cut-offs.
+- [Tip & Bill Split Calculator](https://anandhiillam.netlify.app/calculators/tip-bill-split-calculator/): Split a restaurant or group bill between friends, with an optional tip.
+- [CAGR Calculator](https://anandhiillam.netlify.app/calculators/cagr-calculator/): Find the compound annual growth rate of an investment, business metric or salary.
+- [Stock Average Price Calculator](https://anandhiillam.netlify.app/calculators/stock-average-calculator/): Work out your average buy price after buying a stock or mutual fund at different prices, and your profit or loss.
+- [Loan Comparison Calculator](https://anandhiillam.netlify.app/calculators/loan-comparison/): Compare two loan offers side by side and see which one costs less overall, including processing fees.
+- [Gold Jewellery Price Calculator](https://anandhiillam.netlify.app/calculators/gold-jewellery-price-calculator/): Estimate the final price of gold jewellery including making charges and 3% GST.
+- [Break-Even Calculator](https://anandhiillam.netlify.app/calculators/break-even-calculator/): Find how many units you must sell to cover your costs, and how many to reach a profit target.
+- [Salary Hike Calculator](https://anandhiillam.netlify.app/calculators/salary-hike-calculator/): Calculate your new salary after a percentage hike and see how it compounds over the years.
+
+## Key facts
+- Licence: Apache License 2.0. Source code: {REPO}
+- Cost: free. Sign-up: not required. Data storage: none (everything runs in the browser).
+- Themes: light and dark (northern lights).
+- India GST main rates since 22 Sep 2025: 5% and 18%, with 40% on specified luxury/sin goods.

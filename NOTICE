@@ -1,0 +1,12 @@
+Anandhi Illam - Open-Source Web Apps
+Copyright 2026 Anandhi Illam contributors
+
+This product includes software developed by the Anandhi Illam project (https://anandhiillam.netlify.app/).
+
+Third-party components are loaded at runtime from public CDNs and are not bundled in this repository:
+  - html2canvas: MIT
+  - jsPDF: MIT
+  - SheetJS Community Edition (xlsx): Apache-2.0
+  - qrcode-generator: MIT
+  - Google Fonts (DM Sans, Poppins, Playfair Display, Courier Prime, Noto families): SIL Open Font License 1.1, as listed on fonts.google.com
+  - Code of Conduct text (Contributor Covenant 2.1): CC BY 4.0
