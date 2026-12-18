@@ -31,7 +31,7 @@ python3 -m http.server 8000   # then open http://localhost:8000
 Requires Python 3, Pillow and Node.js.
 
 ```bash
-python3 scripts/build.py --domain https://anandhiillam.netlify.app --repo https://github.com/YOUR-GITHUB-USERNAME/anandhi-illam
+python3 scripts/build.py --domain https://anandhiillam.netlify.app --repo https://github.com/asifcloudview/anandhi-illam
 ```
 
 ## Hosting
